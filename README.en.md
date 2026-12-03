@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://sitoanorma.it/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=next">
-    <img src="https://raw.githubusercontent.com/SitoANorma/cookie-banner/main/.github/logo.svg" alt="SitoANorma" width="72" height="72">
+    <img src="https://raw.githubusercontent.com/sitoanorma/next/main/.github/logo.svg" alt="SitoANorma" width="72" height="72">
   </a>
 </p>
 
@@ -107,7 +107,7 @@ Reading headers makes the page dynamic: that is Next's normal behaviour with non
 
 | Prop | Type | Effect |
 | --- | --- | --- |
-| `config` | `Config` | Banner configuration, the same as `init()` ([options](https://github.com/SitoANorma/cookie-banner/blob/main/README.en.md#options)). |
+| `config` | `Config` | Banner configuration, the same as `init()` ([options](https://github.com/sitoanorma/cookie-banner/blob/main/README.en.md#options)). |
 | `consentMode` | `boolean \| { waitForUpdate, adsDataRedaction, urlPassthrough }` | Inline Consent Mode v2 default; also enables `googleConsentMode` in the banner. |
 | `nonce` | `string` | CSP nonce for the inline script and the banner style. |
 

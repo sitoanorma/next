@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://sitoanorma.it/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=next">
-    <img src="https://raw.githubusercontent.com/SitoANorma/cookie-banner/main/.github/logo.svg" alt="SitoANorma" width="72" height="72">
+    <img src="https://raw.githubusercontent.com/sitoanorma/next/main/.github/logo.svg" alt="SitoANorma" width="72" height="72">
   </a>
 </p>
 
@@ -109,7 +109,7 @@ Leggere gli header rende la pagina dinamica: è il comportamento normale di Next
 
 | Proprietà | Tipo | Effetto |
 | --- | --- | --- |
-| `config` | `Config` | Configurazione del banner, la stessa di `init()` ([opzioni](https://github.com/SitoANorma/cookie-banner#opzioni)). |
+| `config` | `Config` | Configurazione del banner, la stessa di `init()` ([opzioni](https://github.com/sitoanorma/cookie-banner#opzioni)). |
 | `consentMode` | `boolean \| { waitForUpdate, adsDataRedaction, urlPassthrough }` | Default di Consent Mode v2 inline; attiva anche `googleConsentMode` nel banner. |
 | `nonce` | `string` | Nonce CSP per lo script inline e lo stile del banner. |
 
