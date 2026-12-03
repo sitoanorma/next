@@ -1,0 +1,8 @@
+{
+  "name": "sitoanorma-next-example",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev"
+  }
+}
