@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://www.npmjs.com/package/@sitoanorma/next"><img src="https://img.shields.io/npm/v/@sitoanorma/next?color=1a56db" alt="npm"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/npm/l/@sitoanorma/next?color=1a56db" alt="FSL-1.1-MIT license"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm_Shield-1a56db" alt="PolyForm Shield 1.0.0 license"></a>
 </p>
 
 - `<SitoanormaConsent/>` in the root layout: banner configuration and **Google Consent Mode v2** default inline, the
@@ -254,4 +254,5 @@ responsibility of the site owner.
 
 ## License
 
-Source-available ([FSL-1.1-MIT](LICENSE)) © [Magazzini UFO](https://magazziniufo.it): free to use on your own sites and projects, not allowed to be offered as a competing product or service; every version becomes MIT after 2 years.
+[PolyForm Shield 1.0.0](LICENSE) © [Magazzini UFO](https://magazziniufo.it): source available, free to use on your own sites and on your clients' sites, including
+paid work. You may not use it to build a competing product, not even a free one.
