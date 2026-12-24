@@ -1,6 +1,6 @@
 {
   "name": "@sitoanorma/next",
-  "version": "0.12.0",
+  "version": "0.13.0",
   "description": "Banner dei cookie di SitoANorma per Next.js App Router: config e Consent Mode inline, script di terze parti bloccati fino al consenso, hook useConsent, componenti per dati societari ed embed.",
   "license": "SEE LICENSE IN LICENSE",
   "type": "module",

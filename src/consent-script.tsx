@@ -39,6 +39,7 @@ export function createScript(doc: Document, p: ConsentScriptProps): HTMLScriptEl
   s.setAttribute('data-legal-category', p.category);
   if (p.service) s.setAttribute('data-legal-service', p.service);
   for (const [k, v] of Object.entries(p.attributes ?? {})) s.setAttribute(k, v);
+  s.setAttribute('data-legal-activated', '');
   if (p.src) {
     s.async = p.async ?? true;
     if (p.defer) s.defer = true;

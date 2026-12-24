@@ -14,7 +14,10 @@ export interface EmbedProps {
   /** Ricerca per Google Maps. */
   q?: string;
   title: string;
+  /** Predefinita: preferences per le mappe (come nella tabella dei servizi), marketing per il resto. */
   category?: 'preferences' | 'analytics' | 'marketing';
+  /** Id del servizio (data-legal-service) per i contenuti generic, da elencare in config.services. */
+  service?: string;
   poster?: string;
   /** Proporzioni, es. "16/9". */
   aspect?: string;
@@ -31,7 +34,8 @@ export function embedHtml(p: EmbedProps): string {
     ['src', p.src],
     ['q', p.q],
     ['title', p.title],
-    ['category', p.category],
+    ['category', p.category ?? (p.provider === 'maps' ? 'preferences' : undefined)],
+    ['data-legal-service', p.service],
     ['poster', p.poster],
     ['aspect', p.aspect],
     ['start', p.start],

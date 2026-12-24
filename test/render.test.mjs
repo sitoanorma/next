@@ -35,6 +35,13 @@ test('Embed: markup di sa-embed con escape', () => {
   assert.equal(html, '<div style="display:contents"><sa-embed provider="youtube" video-id="dQw4w9WgXcQ" title="Il &quot;video&quot;" category="marketing"></sa-embed></div>');
 });
 
+test('Embed: le mappe chiedono preferences, il servizio dei contenuti generic è dichiarato', () => {
+  const maps = renderToStaticMarkup(h(Embed, { provider: 'maps', q: 'Lodi', title: 'Sede' }));
+  assert.match(maps, /<sa-embed provider="maps" q="Lodi" title="Sede" category="preferences">/);
+  const generic = renderToStaticMarkup(h(Embed, { provider: 'generic', src: 'https://x.example/', title: 'X', service: 'prenotazioni' }));
+  assert.match(generic, /data-legal-service="prenotazioni"/);
+});
+
 test('useConsent lato server: non pronto, niente concesso', () => {
   let v;
   const C = () => {
@@ -54,4 +61,11 @@ test('le direttive use client restano nei file compilati', () => {
   for (const f of ['index.js', 'consent.js', 'company.js', 'preferences-link.js']) {
     assert.doesNotMatch(readFileSync(new URL(`../dist/${f}`, import.meta.url), 'utf8'), /^['"]use client['"];/m, f);
   }
+});
+
+test('ConsentScript: lo script inserito porta gli attributi dello standard', async () => {
+  const { createScript } = await import('../dist/consent-script.js');
+  const attrs = {};
+  createScript({ createElement: () => ({ setAttribute: (k, v) => { attrs[k] = v; } }) }, { category: 'analytics', service: 'plausible', src: 'https://plausible.io/js/script.js', attributes: { 'data-domain': 'esempio.it' } });
+  assert.deepEqual(attrs, { 'data-legal-category': 'analytics', 'data-legal-service': 'plausible', 'data-domain': 'esempio.it', 'data-legal-activated': '' });
 });

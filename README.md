@@ -240,7 +240,7 @@ import '@sitoanorma/embed/css'; // una volta, nel layout
   `vat`, `taxCode`, `address`, `rea`, `capital`, `pec`, `email`, `phone`, `lang` (`'it'`/`'en'`), `labels`, `as`,
   `separator`, `className`.
 - `<Embed/>`: componente client, wrapper di `<sa-embed>` di [`@sitoanorma/embed`](https://www.npmjs.com/package/@sitoanorma/embed)
-  (importato solo nel browser). Proprietà `provider`, `videoId`, `src`, `q`, `title`, `category`, `poster`, `aspect`,
+  (importato solo nel browser). Proprietà `provider`, `videoId`, `src`, `q`, `title`, `category`, `service`, `poster`, `aspect`,
   `start`, `lang`, `className`. L'elemento è dentro un contenitore con `display: contents`.
 
 ## Compilazione
